@@ -19,7 +19,7 @@ Scans your **On Customer**, **On Hold**, **On Hold Engineering**, and **On Hold 
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/maboroshi-inc/pylon-queue-cleanup.git
+git clone https://github.com/carterhiett/pylon-queue-cleanup.git
 ```
 
 ### 2. Install in your agent
