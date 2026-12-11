@@ -1,0 +1,21 @@
+{
+  "name": "pylon-queue-cleanup",
+  "version": "1.0.0",
+  "description": "Automated Pylon queue cleanup — closes completed, stale, and dealer-approval tickets across your support queues.",
+  "author": "Motive HQ",
+  "skills": [
+    {
+      "name": "pylon-queue-setup",
+      "description": "Onboarding setup — configure your Pylon user ID and schedule time",
+      "path": ".claude/skills/pylon-queue-setup.md"
+    },
+    {
+      "name": "pylon-queue-cleanup",
+      "description": "Run the automated queue cleanup across On Customer, On Hold, On Hold Engineering, and On Hold Feature Request queues",
+      "path": ".claude/skills/pylon-queue-cleanup.md"
+    }
+  ],
+  "requirements": {
+    "connectors": ["pylon"]
+  }
+}
